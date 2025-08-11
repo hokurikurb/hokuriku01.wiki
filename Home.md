@@ -9,6 +9,7 @@
 - 配信：なし
 - 実行委員長： taketo1113, kiyohara, kunitoo
 - 主催：Kanazawa.rb, fukui.rb, Toyama.rb
+- ハッシュタグ: `#hokurikurk01`
 
 ### テーマ
 - メインテーマ : みんなの Ruby の使い方
