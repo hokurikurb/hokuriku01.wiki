@@ -16,15 +16,16 @@
 
 ## 担当
 
-* 招待講演スピーカー選定 : kunitoo / Taketo
-* 招待講演スピーカー調整 : PharaohKJ
-* 石川県立図書館の手配 : kiyohara
-* 懇親会 : PharaohKJ
-* 会計 : cotton
-* LP : Keiko
-* 地域Ruby会議 Issue 対応 : kunitoo / muryoimpl
-* スポンサー向けペライチ作成 : kino
-* CFP とりまとめ : taketo
+- 招待講演スピーカー
+    - 選定 : kunitoo / Taketo
+    - 声かけ調整 : PharaohKJ
+- 石川県立図書館の手配 : kiyohara
+- 懇親会 : PharaohKJ
+- 会計 : cotton
+- LP : Keiko
+- 地域Ruby会議 Issue 対応 : kunitoo / muryoimpl
+- スポンサー向けペライチ作成 : kino
+- CFP とりまとめ : taketo
 
 ## 運営関連メモ
 - [マイルストーン](https://github.com/hokurikurb/hokuriku01/wiki/%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3)
