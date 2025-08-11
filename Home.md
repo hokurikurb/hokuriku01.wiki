@@ -14,6 +14,18 @@
 - メインテーマ : みんなの Ruby の使い方
 - 思い : いろいろな事例を紹介しあうことで、北陸における Ruby の活用の幅を広げ、Ruby 人口を増やしたい
 
+## 担当
+
+* 招待講演スピーカー選定 : kunitoo / Taketo
+* 招待講演スピーカー調整 : PharaohKJ
+* 石川県立図書館の手配 : kiyohara
+* 懇親会 : PharaohKJ
+* 会計 : cotton
+* LP : Keiko
+* 地域Ruby会議 Issue 対応 : kunitoo / muryoimpl
+* スポンサー向けペライチ作成 : kino
+* CFP とりまとめ : taketo
+
 ## 運営関連メモ
 - [マイルストーン](https://github.com/hokurikurb/hokuriku01/wiki/%E3%83%9E%E3%82%A4%E3%83%AB%E3%82%B9%E3%83%88%E3%83%BC%E3%83%B3)
 - [スケジュール/タイムテーブル](https://github.com/hokurikurb/hokuriku01/wiki/%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB&%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB)
